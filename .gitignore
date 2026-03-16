@@ -1,0 +1,15 @@
+*.jpg
+*.png
+*.jpeg
+*.json
+*.log
+*.db
+*.sqlite
+*.avi
+*.xml
+
+.idea/
+__pycache__/
+dataset/
+
+config.py
