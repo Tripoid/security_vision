@@ -6,10 +6,10 @@
 *.db
 *.sqlite
 *.avi
-*.xml
 
 .idea/
 __pycache__/
 dataset/
 
 config.py
+face_enc.txt
