@@ -12,4 +12,3 @@ __pycache__/
 dataset/
 
 config.py
-face_enc.txt
